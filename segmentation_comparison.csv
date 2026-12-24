@@ -1,0 +1,4 @@
+Method,Dice,IoU,ms/image
+Otsu (baseline),0.172,0.098,0.23
+Region growing,0.211,0.162,1.708
+Adaptive + morphology (selected),0.549,0.46,2.484

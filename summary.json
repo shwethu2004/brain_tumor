@@ -1,0 +1,9 @@
+{
+  "images": 800,
+  "train": 557,
+  "test": 243,
+  "patients": 109,
+  "selected_model": "Random Forest",
+  "k": 1.0,
+  "feature_ms_per_image": 24.2
+}

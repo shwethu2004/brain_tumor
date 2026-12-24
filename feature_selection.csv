@@ -1,0 +1,33 @@
+feature,status,reason,F_score
+pre_mean,REMOVED,"weak link to tumor label (F-score 0.5, outside top 20)",0.55
+pre_std,REMOVED,"weak link to tumor label (F-score 0.0, outside top 20)",0.03
+pre_p95,REMOVED,duplicate of pre_p99 (correlation 0.96),4.89
+pre_p99,KEPT,kept,13.62
+pre_skew,KEPT,kept,24.13
+flair_mean,KEPT,kept,46.57
+flair_std,REMOVED,duplicate of flair_p95 (correlation 0.97),7.74
+flair_p95,KEPT,kept,24.88
+flair_p99,KEPT,kept,53.84
+flair_skew,KEPT,kept,3.22
+post_mean,KEPT,kept,4.37
+post_std,REMOVED,"weak link to tumor label (F-score 0.0, outside top 20)",0.02
+post_p95,KEPT,kept,2.4
+post_p99,KEPT,kept,20.59
+post_skew,KEPT,kept,13.76
+area_ratio,KEPT,kept,17.16
+perimeter,KEPT,kept,9.71
+circularity,KEPT,kept,36.18
+solidity,KEPT,kept,36.85
+aspect_ratio,KEPT,kept,11.02
+extent,KEPT,kept,64.98
+region_contrast,REMOVED,"weak link to tumor label (F-score 0.0, outside top 20)",0.05
+glcm_contrast_d1,REMOVED,duplicate of glcm_contrast_d3 (correlation 0.96),13.66
+glcm_contrast_d3,KEPT,kept,19.29
+glcm_dissimilarity_d1,REMOVED,duplicate of glcm_dissimilarity_d3 (correlation 0.98),3.12
+glcm_dissimilarity_d3,KEPT,kept,5.61
+glcm_homogeneity_d1,REMOVED,duplicate of glcm_homogeneity_d3 (correlation 0.97),0.0
+glcm_homogeneity_d3,REMOVED,"weak link to tumor label (F-score 0.0, outside top 20)",0.02
+glcm_energy_d1,REMOVED,duplicate of glcm_energy_d3 (correlation 1.00),7.74
+glcm_energy_d3,KEPT,kept,7.91
+glcm_correlation_d1,REMOVED,"weak link to tumor label (F-score 0.1, outside top 20)",0.06
+glcm_correlation_d3,KEPT,kept,15.03

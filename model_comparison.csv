@@ -1,0 +1,4 @@
+Model,CV F1 (train),Accuracy,Precision,Recall,F1,ROC AUC,Train time (s),Predict ms/image
+Logistic Regression (baseline),0.695,0.733,0.742,0.724,0.733,0.8,0.01,0.002
+SVM (RBF),0.712,0.79,0.8,0.78,0.79,0.87,0.042,0.025
+Random Forest,0.713,0.737,0.74,0.74,0.74,0.837,0.331,0.035
